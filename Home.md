@@ -22,6 +22,8 @@ Welcome to the psgg-cpp-sample wiki!
 (2) Copy psgg-cpp-sample/reference/test.cpp to c:\hoge  
 (3) Double-click "make.bat" in c:\hoge then the batch shows "Hello!..." as result of compiling and running.  
 
+![](https://raw.githubusercontent.com/NNNIC/psgg-cpp-sample/master/wiki/1st.PNG)
+
 ## 3. Create states
 
 (1) S_PRINT
@@ -44,4 +46,6 @@ Welcome to the psgg-cpp-sample wiki!
 
 ![](https://raw.githubusercontent.com/NNNIC/psgg-cpp-sample/master/wiki/state.PNG)
 
+## 4. Result
 
+![](https://raw.githubusercontent.com/NNNIC/psgg-cpp-sample/master/wiki/result.PNG)
